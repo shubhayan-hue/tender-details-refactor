@@ -1,0 +1,32 @@
+# Tender Sync - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Web Framework
+flask==3.0.0
+gunicorn==21.2.0
+
+# Database
+mysql-connector-python==8.2.0
+
+# HTTP Client
+requests==2.31.0
+
+# Web Scraping
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# GCP Integration (optional, for Secret Manager)
+google-cloud-secret-manager==2.16.0
+
+# Utilities
+urllib3>=2.0.0
+
+# Email (included in stdlib, but listed for clarity)
+# smtplib - built-in
+# email - built-in
+
+# Data handling (optional, for email reports)
+pandas==2.1.3

@@ -1,0 +1,41 @@
+# Docker Ignore - Files not needed in the container
+
+# Git
+.git
+.gitignore
+
+# Environment files (use Secret Manager in production)
+.env
+.env.*
+
+# Documentation
+*.md
+docs/
+
+# IDE
+.idea/
+.vscode/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+venv/
+.venv/
+
+# Testing
+.pytest_cache/
+.coverage
+tests/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Legacy files
+*.bak
+daily_tenderdetail+database+zoho*
